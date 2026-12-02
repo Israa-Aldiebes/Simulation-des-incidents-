@@ -1,0 +1,28 @@
+# Environnement et secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Base de données et fichiers temporaires
+runtime/
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Documents RAG
+data/*.pdf
+
+# IDE
+.vscode/
+.idea/

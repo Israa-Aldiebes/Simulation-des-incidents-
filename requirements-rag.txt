@@ -1,0 +1,4 @@
+-r requirements.txt
+sentence-transformers==5.7.0
+transformers>=4.56,<5
+chromadb==1.5.9
